@@ -1,10 +1,19 @@
-# Every one write all experments in Record with outputs
+https://www.bleepingcomputer.com/
 
-# Ex1 & Ex5 & Ex9 : 601, 606, 610, 614, 618, 622, 627, 631, 635, 639, 644, 649, 653, 657, 661, L02, L06
+https://www.securityweek.com/
 
-# Ex2 & Ex6 & Ex10: 603, 607, 611, 615, 619, 623, 628, 632, 636, 640, 645, 650, 654, 658, 662, L03, 
+https://www.darkreading.com/
 
-# Ex3 & Ex7 & Ex11: 604, 608, 612, 616, 620, 624, 629, 633, 637, 641, 646, 651, 655, 659, 663, L04,
+https://www.sans.org/apac
 
-# Ex4 & Ex8 & Ex12: 605, 609, 613, 617, 621, 626, 630, 634, 638, 643, 647, 652, 656, 660, L01, L05
+https://www.cisa.gov/news-events/cybersecurity-advisories
+
+https://www.csk.gov.in/alerts.html
+
+https://thehackernews.com/
  
+https://www.reuters.com/technology/cybersecurity/
+
+https://www.cyberdaily.au/
+
+https://www.crowdstrike.com/en-us/blog/
